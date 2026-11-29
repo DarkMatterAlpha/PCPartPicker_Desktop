@@ -87,6 +87,7 @@ PCPartPicker_Desktop/
 │   ├── ecrane.md              ← descrierea ecranelor și a fluxului de navigare
 │   └── screenshots/           ← capturile celor 10 ecrane din Figma
 ├── docs/
+│   ├── plan-gantt.gan         ← planul Gantt (se deschide cu GanttProject)
 │   └── roluri-echipa.md       ← rolurile și responsabilitățile echipei
 └── testare/
     └── plan-testare.md        ← scenariile de testare a prototipului
@@ -98,7 +99,7 @@ PCPartPicker_Desktop/
 |---|---|
 | **Figma** | Designul interfeței și prototipul interactiv |
 | **Trello** | Panoul Kanban: Planificare, Design interfață, Funcționalități principale, Testare prototip |
-| **GanttProject** | Planul cu sarcini și termene |
+| **GanttProject** | Planul cu sarcini și termene, 22 septembrie – 30 noiembrie 2026 ([docs/plan-gantt.gan](docs/plan-gantt.gan)) |
 | **Google Docs** | Documentul de cerințe |
 | **GitHub** | Documentație, capturi, colaborare prin commit-uri și pull request-uri |
 
