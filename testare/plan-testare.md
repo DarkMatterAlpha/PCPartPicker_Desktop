@@ -23,4 +23,10 @@ Coloana **Rezultat** o completează testerul: ✅ trecut, ❌ problemă (cu desc
 
 | # | Ecran | Descriere | Status |
 |---|---|---|---|
-| ! | ! | ! | ! |
+| T4 | 03 | Nu se deschide 04 cu preturile pe magazine | ❌ |
+| T5 | 04 | Nu se revine la lista | ❌ |
+| T8 | 06 | Nu este asa buton "Unde ridic piesele" | ❌ |
+| T9 | 02 | Nici un element nu se deschide | ❌ |
+| T10 | 02-10 | Nici unul nu se deschide | ❌ |
+| T11 | 08 | Nu merge | ❌ |
+| T12 | 10 | Nu lucreaza | ❌ |
