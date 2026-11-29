@@ -55,8 +55,8 @@ PC Builder rezolvă toate trei într-o singură aplicație.
 
 | Membru | Roluri | Contribuții principale |
 |---|---|---|
-| **Roman** | Coordonator de proiect · Designer UI/UX · Programator front-end | Prototipul Figma (10 ecrane, navigare interactivă), structura repository-ului, documentația de design |
-| **DarkMatter** ([DarkMatterAlpha](https://github.com/DarkMatterAlpha)) | Programator back-end · Tester | Specificarea funcționalităților și a logicii de compatibilitate, testarea prototipului |
+| **Tataroi Roman** | Coordonator de proiect · Designer UI/UX · Programator front-end | Prototipul Figma (10 ecrane, navigare interactivă), structura repository-ului, documentația de design |
+| **Sîrbu Iulian** („DarkMatter”, [DarkMatterAlpha](https://github.com/DarkMatterAlpha)) | Programator back-end · Tester | Specificarea funcționalităților și a logicii de compatibilitate, testarea prototipului |
 
 Responsabilitățile detaliate sunt în [docs/roluri-echipa.md](docs/roluri-echipa.md).
 
