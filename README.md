@@ -55,21 +55,21 @@ PC Builder rezolvă toate trei într-o singură aplicație.
 
 | Membru | Roluri | Contribuții principale |
 |---|---|---|
-| **Tataroi Roman** | Coordonator de proiect · Designer UI/UX · Programator front-end | Prototipul Figma (10 ecrane, navigare interactivă), structura repository-ului, documentația de design |
+| **Tataroi Roman** | Coordonator de proiect · Designer UI/UX · Programator front-end | Prototipul Figma (11 ecrane, navigare interactivă), structura repository-ului, documentația de design |
 | **Sîrbu Iulian** („DarkMatter”, [DarkMatterAlpha](https://github.com/DarkMatterAlpha)) | Programator back-end · Tester | Specificarea funcționalităților și a logicii de compatibilitate, testarea prototipului |
 
 Responsabilitățile detaliate sunt în [docs/roluri-echipa.md](docs/roluri-echipa.md).
 
 ## Prototipul (Figma)
 
-Prototipul are 10 ecrane legate între ele. Fluxul principal de utilizare:
+Prototipul are 11 ecrane legate între ele. Fluxul principal de utilizare:
 
 ```
 01 Autentificare → 02 Configurația curentă → 03 Selector placă de bază → 04 Detalii piesă
    → 05 Incompatibilitate și buget depășit → 06 Rezumat final → 07 Magazine partenere și ridicare
 ```
 
-Din bara de meniu se ajunge la **08 Setări** (Setări), **09 Ajutor** (Ajutor) și **10 Configurațiile mele** (Fișier).
+Din bara de meniu se ajunge la **08 Setări** (Setări), **09 Ajutor** (Ajutor), **10 Configurațiile mele** (Fișier) și **11 Comparare componente** (Unelte). Compararea se deschide și din detaliile piesei, cu butonul „⇄ Compară cu altă placă”.
 
 | | |
 |---|---|
@@ -85,7 +85,7 @@ PCPartPicker_Desktop/
 ├── README.md                  ← acest fișier
 ├── design/
 │   ├── ecrane.md              ← descrierea ecranelor și a fluxului de navigare
-│   └── screenshots/           ← capturile celor 10 ecrane din Figma
+│   └── screenshots/           ← capturile celor 11 ecrane din Figma
 ├── docs/
 │   ├── plan-gantt.gan         ← planul Gantt (se deschide cu GanttProject)
 │   └── roluri-echipa.md       ← rolurile și responsabilitățile echipei
