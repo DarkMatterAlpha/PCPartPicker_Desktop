@@ -5,7 +5,7 @@ Coloana **Rezultat** o completează testerul: ✅ trecut, ❌ problemă (cu desc
 
 | # | Scenariu | Pași | Rezultat așteptat | Rezultat |
 |---|---|---|---|---|
-| T1 | Autentificare | Pe 01, apasă „Autentificare” | Se deschide  | |
+| T1 | Autentificare | Pe 01, apasă „Autentificare” | Se deschide 02 | |
 | T2 | Intrare ca oaspete | Pe 01, apasă „Continuă ca Oaspete” | Se deschide 02 | |
 | T3 | Adăugare placă de bază | Pe 02, apasă „+ Adaugă Placă de Bază” | Se deschide 03 cu doar plăci LGA1700 | |
 | T4 | Detalii piesă | Pe 03, apasă pe un card de produs | Se deschide 04 cu prețurile pe magazine | |
