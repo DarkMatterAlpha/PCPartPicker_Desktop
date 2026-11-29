@@ -23,4 +23,4 @@ Coloana **Rezultat** o completează testerul: ✅ trecut, ❌ problemă (cu desc
 
 | # | Ecran | Descriere | Status |
 |---|---|---|---|
-| | | | |
+| ! | ! | ! | ! |
