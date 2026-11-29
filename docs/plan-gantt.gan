@@ -1,51 +1,147 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project name="PCPartPicker_Desktop" company="Tataroi Roman, Sîrbu Iulian" webLink="https://github.com/DarkMatterAlpha/PCPartPicker_Desktop" view-date="2026-09-21" view-index="0" gantt-divider-location="420" resource-divider-location="300" version="3.2.3247" locale="ro">
-<description><![CDATA[Planul proiectului PC Builder (aplicație desktop de configurare a PC-ului și comparare a prețurilor). Perioada: 22 septembrie – 30 noiembrie 2026.]]></description>
-<view zooming-state="default:2" id="gantt-chart">
-<field id="tpd3" name="Nume" width="260" order="0"/><field id="tpd4" name="Început" width="80" order="1"/><field id="tpd5" name="Sfârșit" width="80" order="2"/>
-</view>
-<view id="resource-table"><field id="0" name="Nume" width="210" order="0"/><field id="1" name="Rol" width="200" order="1"/></view>
-<calendars><day-types><day-type id="0"/><day-type id="1"/><default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/><only-show-weekends value="false"/><overriden-day-types/><days/></day-types></calendars>
-<tasks empty-milestones="true">
-<taskproperties><taskproperty id="tpd0" name="type" type="default" valuetype="icon"/><taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/><taskproperty id="tpd2" name="info" type="default" valuetype="icon"/><taskproperty id="tpd3" name="name" type="default" valuetype="text"/><taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/><taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/><taskproperty id="tpd6" name="duration" type="default" valuetype="int"/><taskproperty id="tpd7" name="completion" type="default" valuetype="int"/><taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/><taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/></taskproperties>
-<task id="0" name="1. Planificare" color="#8cb6ce" meeting="false" start="2026-09-22" duration="9" complete="94" expand="true">
-<task id="1" name="Alegerea ideii aplicației" color="#8cb6ce" meeting="false" start="2026-09-22" duration="2" complete="100" expand="true"><depend id="2" type="2" difference="0" hardness="Rubber"/></task>
-<task id="2" name="Stabilirea rolurilor în echipă" color="#8cb6ce" meeting="false" start="2026-09-24" duration="2" complete="100" expand="true"><depend id="3" type="2" difference="0" hardness="Rubber"/></task>
-<task id="3" name="Panoul Kanban în Trello" color="#8cb6ce" meeting="false" start="2026-09-28" duration="2" complete="70" expand="true"><depend id="4" type="2" difference="0" hardness="Rubber"/></task>
-<task id="4" name="Planul Gantt" color="#8cb6ce" meeting="false" start="2026-09-30" duration="3" complete="100" expand="true"></task>
-<task id="5" name="Plan aprobat" color="#8cb6ce" meeting="true" start="2026-10-02" duration="0" complete="100" expand="true"><depend id="7" type="2" difference="0" hardness="Rubber"/><depend id="8" type="2" difference="0" hardness="Rubber"/></task>
-</task>
-<task id="6" name="2. Analiza și specificarea cerințelor" color="#a2d39c" meeting="false" start="2026-10-05" duration="10" complete="100" expand="true">
-<task id="7" name="Cercetarea magazinelor și a pieselor" color="#a2d39c" meeting="false" start="2026-10-05" duration="4" complete="100" expand="true"><depend id="9" type="2" difference="0" hardness="Rubber"/></task>
-<task id="8" name="Repository GitHub și lista funcționalităților" color="#a2d39c" meeting="false" start="2026-10-06" duration="4" complete="100" expand="true"><depend id="9" type="2" difference="0" hardness="Rubber"/></task>
-<task id="9" name="Documentul de cerințe (Google Docs)" color="#a2d39c" meeting="false" start="2026-10-12" duration="5" complete="100" expand="true"></task>
-<task id="10" name="Cerințe finalizate" color="#a2d39c" meeting="true" start="2026-10-16" duration="0" complete="100" expand="true"><depend id="12" type="2" difference="0" hardness="Rubber"/></task>
-</task>
-<task id="11" name="3. Design interfață (Figma)" color="#f4c06b" meeting="false" start="2026-10-19" duration="20" complete="100" expand="true">
-<task id="12" name="Wireframe-uri și fluxul de navigare" color="#f4c06b" meeting="false" start="2026-10-19" duration="5" complete="100" expand="true"><depend id="13" type="2" difference="0" hardness="Rubber"/></task>
-<task id="13" name="Paleta de culori și componentele" color="#f4c06b" meeting="false" start="2026-10-26" duration="5" complete="100" expand="true"><depend id="14" type="2" difference="0" hardness="Rubber"/></task>
-<task id="14" name="Ecranele principale 01–06" color="#f4c06b" meeting="false" start="2026-11-02" duration="10" complete="100" expand="true"></task>
-<task id="15" name="Design aprobat" color="#f4c06b" meeting="true" start="2026-11-13" duration="0" complete="100" expand="true"><depend id="19" type="2" difference="0" hardness="Rubber"/></task>
-</task>
-<task id="16" name="4. Funcționalități principale" color="#e89a9a" meeting="false" start="2026-11-02" duration="15" complete="100" expand="true">
-<task id="17" name="Logica de compatibilitate a pieselor" color="#e89a9a" meeting="false" start="2026-11-02" duration="8" complete="100" expand="true"></task>
-<task id="18" name="Compararea prețurilor și bugetul" color="#e89a9a" meeting="false" start="2026-11-09" duration="6" complete="100" expand="true"><depend id="24" type="2" difference="0" hardness="Rubber"/></task>
-<task id="19" name="Prototipul interactiv și ecranele 07–10" color="#e89a9a" meeting="false" start="2026-11-16" duration="5" complete="100" expand="true"><depend id="21" type="2" difference="0" hardness="Rubber"/><depend id="24" type="2" difference="0" hardness="Rubber"/></task>
-</task>
-<task id="20" name="5. Documentare și colaborare (GitHub)" color="#b8a4d6" meeting="false" start="2026-11-23" duration="5" complete="75" expand="true">
-<task id="21" name="Capturi, descrieri și README complet" color="#b8a4d6" meeting="false" start="2026-11-23" duration="3" complete="100" expand="true"><depend id="22" type="2" difference="0" hardness="Rubber"/></task>
-<task id="22" name="Pull request-uri și review" color="#b8a4d6" meeting="false" start="2026-11-26" duration="2" complete="50" expand="true"><depend id="28" type="2" difference="0" hardness="Rubber"/></task>
-</task>
-<task id="23" name="6. Testare prototip" color="#9fd3d9" meeting="false" start="2026-11-23" duration="5" complete="60" expand="true">
-<task id="24" name="Testarea fluxului din prototip" color="#9fd3d9" meeting="false" start="2026-11-23" duration="3" complete="60" expand="true"><depend id="25" type="2" difference="0" hardness="Rubber"/></task>
-<task id="25" name="Corectarea problemelor găsite" color="#9fd3d9" meeting="false" start="2026-11-26" duration="2" complete="60" expand="true"><depend id="28" type="2" difference="0" hardness="Rubber"/></task>
-</task>
-<task id="26" name="7. Prezentarea proiectului" color="#c9c9c9" meeting="false" start="2026-11-26" duration="3" complete="10" expand="true">
-<task id="27" name="Pregătirea prezentării (Slides / Canva)" color="#c9c9c9" meeting="false" start="2026-11-26" duration="2" complete="20" expand="true"><depend id="28" type="2" difference="0" hardness="Rubber"/></task>
-<task id="28" name="Prezentarea în fața clasei" color="#c9c9c9" meeting="false" start="2026-11-30" duration="1" complete="0" expand="true"></task>
-</task>
-</tasks>
-<resources><resource id="0" name="Tataroi Roman" function="Default:1" contacts="" phone=""/><resource id="1" name="Sîrbu Iulian" function="Default:1" contacts="" phone=""/></resources>
-<allocations><allocation task-id="1" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="1" resource-id="1" function="Default:1" responsible="false" load="100.0"/><allocation task-id="2" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="2" resource-id="1" function="Default:1" responsible="false" load="100.0"/><allocation task-id="3" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="4" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="7" resource-id="1" function="Default:1" responsible="true" load="100.0"/><allocation task-id="8" resource-id="1" function="Default:1" responsible="true" load="100.0"/><allocation task-id="9" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="9" resource-id="1" function="Default:1" responsible="false" load="100.0"/><allocation task-id="12" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="13" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="14" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="17" resource-id="1" function="Default:1" responsible="true" load="100.0"/><allocation task-id="18" resource-id="1" function="Default:1" responsible="true" load="100.0"/><allocation task-id="19" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="21" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="22" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="22" resource-id="1" function="Default:1" responsible="false" load="100.0"/><allocation task-id="24" resource-id="1" function="Default:1" responsible="true" load="100.0"/><allocation task-id="25" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="27" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="27" resource-id="1" function="Default:1" responsible="false" load="100.0"/><allocation task-id="28" resource-id="0" function="Default:1" responsible="true" load="100.0"/><allocation task-id="28" resource-id="1" function="Default:1" responsible="false" load="100.0"/></allocations>
-<vacations/><previous/><roles roleset-name="Default"/>
+<?xml version="1.0" encoding="UTF-8"?><project name="PCPartPicker_Desktop" company="Tataroi Roman, Sîrbu Iulian" webLink="https://github.com/DarkMatterAlpha/PCPartPicker_Desktop" view-date="2026-08-23" view-index="0" gantt-divider-location="421" resource-divider-location="300" version="3.3.3330" locale="en_AU">
+    <description><![CDATA[Planul proiectului PC Builder (aplicație desktop de configurare a PC-ului și comparare a prețurilor). Perioada: 22 septembrie – 30 noiembrie 2026.]]></description>
+    <view zooming-state="default:6" id="gantt-chart">
+        <field id="tpd3" name="Name" width="251" order="0"/>
+        <field id="tpd4" name="Begin date" width="77" order="1"/>
+        <field id="tpd5" name="End date" width="77" order="2"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Name" width="152" order="0"/>
+        <field id="1" name="Default role" width="144" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="15ef5a35dff6457fa2412660795a8608" name="1. Planificare" color="#8cb6ce" meeting="false" start="2026-09-22" duration="9" complete="93" expand="true">
+            <task id="1" uid="4db49c740fbc485199293b52273c68f9" name="Alegerea ideii aplicației" color="#8cb6ce" meeting="false" start="2026-09-22" duration="2" complete="100" expand="true">
+                <depend id="2" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="2" uid="0ff5cf088089464f89eecb72c273a9a7" name="Stabilirea rolurilor în echipă" color="#8cb6ce" meeting="false" start="2026-09-24" duration="2" complete="100" expand="true">
+                <depend id="3" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="3" uid="f87976000fc44e728c0328fe4b35bb27" name="Panoul Kanban în Trello" color="#8cb6ce" meeting="false" start="2026-09-28" duration="2" complete="70" expand="true">
+                <depend id="4" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="4" uid="791c0557c2374811be89b19f11a25b69" name="Planul Gantt" color="#8cb6ce" meeting="false" start="2026-09-30" duration="3" complete="100" expand="true"/>
+            <task id="5" uid="7d0197ea0b15433998d5a64747ac66d0" name="Plan aprobat" color="#8cb6ce" meeting="true" start="2026-10-02" duration="0" complete="100" expand="true">
+                <depend id="7" type="2" difference="0" hardness="Rubber"/>
+                <depend id="8" type="2" difference="0" hardness="Rubber"/>
+            </task>
+        </task>
+        <task id="6" uid="78ff90bafd0741b1b485dcaf5d5c38b5" name="2. Analiza și specificarea cerințelor" color="#a2d39c" meeting="false" start="2026-10-05" duration="10" complete="100" expand="true">
+            <task id="7" uid="ae03ba713e52455290ece2f9aaa1a049" name="Cercetarea magazinelor și a pieselor" color="#a2d39c" meeting="false" start="2026-10-05" duration="4" complete="100" expand="true">
+                <depend id="9" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="8" uid="8ae3051c74734eab88bc2146b95df030" name="Repository GitHub și lista funcționalităților" color="#a2d39c" meeting="false" start="2026-10-06" duration="4" complete="100" expand="true">
+                <depend id="9" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="9" uid="eec03fa4eca64cd99579b67ce4ef76c5" name="Documentul de cerințe (Google Docs)" color="#a2d39c" meeting="false" start="2026-10-12" duration="5" complete="100" expand="true"/>
+            <task id="10" uid="f83223ded00f4fe3b6c86581ca622832" name="Cerințe finalizate" color="#a2d39c" meeting="true" start="2026-10-16" duration="0" complete="100" expand="true">
+                <depend id="12" type="2" difference="0" hardness="Rubber"/>
+            </task>
+        </task>
+        <task id="11" uid="2f7aa784a7e24c39bb53457b73f3f9ed" name="3. Design interfață (Figma)" color="#f4c06b" meeting="false" start="2026-10-19" duration="20" complete="100" expand="true">
+            <task id="12" uid="cfbbb00c20384ceba8e35bbdad41407d" name="Wireframe-uri și fluxul de navigare" color="#f4c06b" meeting="false" start="2026-10-19" duration="5" complete="100" expand="true">
+                <depend id="13" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="13" uid="f4d7b509cfb64b16861884c500c8db5c" name="Paleta de culori și componentele" color="#f4c06b" meeting="false" start="2026-10-26" duration="5" complete="100" expand="true">
+                <depend id="14" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="14" uid="461843edb3de48188b45328fe88c2c98" name="Ecranele principale 01–06" color="#f4c06b" meeting="false" start="2026-11-02" duration="10" complete="100" expand="true"/>
+            <task id="15" uid="a80cc8bd25ff44d6bbb25c46793c70cb" name="Design aprobat" color="#f4c06b" meeting="true" start="2026-11-13" duration="0" complete="100" expand="true">
+                <depend id="19" type="2" difference="0" hardness="Rubber"/>
+            </task>
+        </task>
+        <task id="16" uid="ef395f482dd64e08ba9fb4222949552c" name="4. Funcționalități principale" color="#e89a9a" meeting="false" start="2026-11-02" duration="15" complete="100" expand="true">
+            <task id="17" uid="9c6b5ea13f274f8ca089b4d6d9844858" name="Logica de compatibilitate a pieselor" color="#e89a9a" meeting="false" start="2026-11-02" duration="8" complete="100" expand="true"/>
+            <task id="18" uid="251163e84dcf4ce38943b5a570612ea3" name="Compararea prețurilor și bugetul" color="#e89a9a" meeting="false" start="2026-11-09" duration="6" complete="100" expand="true">
+                <depend id="24" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="19" uid="0b7e2c14e36840d5b8854579c1e19b99" name="Prototipul interactiv și ecranele 07–10" color="#e89a9a" meeting="false" start="2026-11-16" duration="5" complete="100" expand="true">
+                <depend id="21" type="2" difference="0" hardness="Rubber"/>
+                <depend id="24" type="2" difference="0" hardness="Rubber"/>
+            </task>
+        </task>
+        <task id="20" uid="4f77352225864b0787c51a5d3001a6dc" name="5. Documentare și colaborare (GitHub)" color="#b8a4d6" meeting="false" start="2026-11-23" duration="5" complete="80" expand="true">
+            <task id="21" uid="af6d435d952d4228a49dbbe0d0e14a3d" name="Capturi, descrieri și README complet" color="#b8a4d6" meeting="false" start="2026-11-23" duration="3" complete="100" expand="true">
+                <depend id="22" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="22" uid="a2c0e9b12ae94edc886e264bfcd633d8" name="Pull request-uri și review" color="#b8a4d6" meeting="false" start="2026-11-26" duration="2" complete="50" expand="true">
+                <depend id="28" type="2" difference="0" hardness="Rubber"/>
+            </task>
+        </task>
+        <task id="23" uid="0a4ba767c3454257b74771bd4f5a427e" name="6. Testare prototip" color="#9fd3d9" meeting="false" start="2026-11-23" duration="5" complete="60" expand="true">
+            <task id="24" uid="caee1d57a8f942b5bd39c521031a0968" name="Testarea fluxului din prototip" color="#9fd3d9" meeting="false" start="2026-11-23" duration="3" complete="60" expand="true">
+                <depend id="25" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="25" uid="9dd3a427ccc548569eb067d50a8fb6f7" name="Corectarea problemelor găsite" color="#9fd3d9" meeting="false" start="2026-11-26" duration="2" complete="60" expand="true">
+                <depend id="28" type="2" difference="0" hardness="Rubber"/>
+            </task>
+        </task>
+        <task id="26" uid="a21b6664bdae47fcad2a39907b0fb1eb" name="7. Prezentarea proiectului" color="#c9c9c9" meeting="false" start="2026-11-26" duration="3" complete="13" expand="true">
+            <task id="27" uid="921376aa67e8460491040c78711804e1" name="Pregătirea prezentării (Slides / Canva)" color="#c9c9c9" meeting="false" start="2026-11-26" duration="2" complete="20" expand="true">
+                <depend id="28" type="2" difference="0" hardness="Rubber"/>
+            </task>
+            <task id="28" uid="4c9bd5f4aa86424c92edc0e6dab0ae25" name="Prezentarea în fața clasei" color="#c9c9c9" meeting="false" start="2026-11-30" duration="1" complete="0" expand="true"/>
+        </task>
+    </tasks>
+    <resources>
+        <resource id="0" name="Tataroi Roman" function="Default:1" contacts="" phone=""/>
+        <resource id="1" name="Sîrbu Iulian" function="Default:1" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="1" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="3" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="4" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="9" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="12" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="13" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="14" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="19" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="21" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="22" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="25" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="27" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="28" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="1" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="2" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="7" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="8" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="9" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="17" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="18" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="22" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="24" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="27" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="28" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
 </project>
