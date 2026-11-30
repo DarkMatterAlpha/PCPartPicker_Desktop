@@ -14,7 +14,7 @@ Coloana **Rezultat** o completează testerul: ✅ trecut, ❌ problemă (cu desc
 | T7 | Corectare automată | Pe 05, apasă „Corectează automat configurația” | Se deschide 06, toate piesele compatibile | ✅ |
 | T8 | Magazine și ridicare | Pe 06, apasă „Unde ridic piesele →” | Se deschide 07 cu adresele și stocul | ✅ |
 | T9 | Meniul lateral | Pe 02, apasă pe fiecare element din meniul lateral | Fiecare deschide ecranul corect | ✅ |
-| T10 | Bara de meniu | Pe orice ecran 02–10, apasă Fișier, Unelte, Setări, Ajutor | Se deschid 10, 05, 08, 09 | ✅ |
+| T10 | Bara de meniu | Pe orice ecran 02–10, apasă Fișier, Unelte, Setări, Ajutor | Se deschid 10, 11, 08, 09 | ✅ |
 | T11 | Setări | Pe 08, apasă „Salvează setările” | Revine la 02 | ✅ |
 | T12 | Configurații salvate | Pe 10, apasă „Deschide” la prima configurație | Se deschide 02 | ✅ |
 | T13 | Scalare | Deschide prototipul pe alt ecran / alt calculator | Ecranul se vede întreg, nedecupat | ✅ |
@@ -23,6 +23,6 @@ Coloana **Rezultat** o completează testerul: ✅ trecut, ❌ problemă (cu desc
 
 | # | Ecran | Descriere | Status |
 |---|---|---|---|
-| 1 | 03–12 | T4, T5, T8–T12 au picat la prima testare: s-a folosit o versiune veche a prototipului (code layer). Retestate în modul Present | Rezolvat, trec |
+| 1 | 02–10 | T4, T5, T8–T12 au picat la prima testare: s-a folosit o versiune veche a prototipului (code layer). Retestate în modul Present | Rezolvat, trec |
 | 2 | 03 | Lipsește un buton separat „Detalii” pe cardul de produs | Propunere |
 | 3 | Meniu lateral | „Configurator” și „Compatibilitate” pot fi confundate | Propunere |
